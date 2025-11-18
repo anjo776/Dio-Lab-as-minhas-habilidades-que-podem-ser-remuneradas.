@@ -5,7 +5,7 @@ Técnicas (Hard Skills):
 
 Programação, design gráfico, marketing digital, idiomas, escrita, edição de vídeo, etc.
 
-Interpessoais (Soft Skills):
+Interpessoais (Soft Skills)
 
 Comunicação, liderança, negociação, criatividade, resolução de problemas.
 
